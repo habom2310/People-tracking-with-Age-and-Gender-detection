@@ -19,3 +19,6 @@ var/
 *.egg-info/
 .installed.cfg
 *.egg
+
+# Pictures of people saved by detect_and_tracker.py
+img/

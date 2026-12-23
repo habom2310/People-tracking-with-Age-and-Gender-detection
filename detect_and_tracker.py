@@ -5,6 +5,7 @@
 from pyimagesearch.centroidtracker import CentroidTracker
 import numpy as np
 import argparse
+import os
 from imutils import face_utils
 import imutils
 import time
@@ -50,6 +51,8 @@ cap =cv2.VideoCapture(0)
 time.sleep(1.0)
 
 font = cv2.FONT_HERSHEY_SIMPLEX
+# pictures of the people seen are saved here; git ignores this folder
+os.makedirs('img', exist_ok=True)
 # loop over the frames from the video stream
 person = 0
 cnt = 0
